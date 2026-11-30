@@ -16,7 +16,7 @@ The converted dataset and information PKLs are generated locally from the origin
 
 | Resource | Link |
 |---|---|
-| AGHRI paper preprint | [SSRN preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7360013) |
+| AGHRI journal paper | [Computers and Electronics in Agriculture](https://doi.org/10.1016/j.compag.2026.112705) |
 | Original AGHRI dataset | [University of Lincoln Research Repository](https://doi.org/10.24385/lincoln.32982638) |
 | General AGHRI dataset tools | [LCAS/AGHRI-dataset-tools](https://github.com/LCAS/AGHRI-dataset-tools) |
 | Conversion and PKL-generation tools (current) | [AGHRI-nuScenes-tools](https://github.com/Prabuddhi-05/AGHRI-nuScenes-tools) |
@@ -314,6 +314,19 @@ These tools are designed for:
 **AGHRI: A dataset for multimodal robot perception of humans in agricultural and off-road environments**
 
 - **Original dataset:** [University of Lincoln Research Repository](https://doi.org/10.24385/lincoln.32982638)
-- **Submitted manuscript / preprint:** [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7360013)
+- **Published journal paper:** [Computers and Electronics in Agriculture](https://doi.org/10.1016/j.compag.2026.112705)
 
-When using these tools with AGHRI, please cite the original AGHRI dataset and the associated manuscript where appropriate. Use the dataset and manuscript pages for the current author list, dataset version, and preferred citation information.
+When using these tools with AGHRI, please cite the original AGHRI dataset and the published paper where appropriate. Use the dataset DOI page for the current dataset version and its preferred citation.
+
+```bibtex
+@article{Wariyapperuma_2027,
+  title = {AGHRI: A dataset and benchmark for multimodal robot perception of humans in agricultural and off-road environments},
+  author = {Wariyapperuma, Prabuddhi and Huang, Zhuoling and Vu, Hai and Roque, Ernesto and Sanz, Michel and Kulathunga, Geesara and Soriano, Luis and Arevalo, Tito and Cielniak, Grzegorz and Hanheide, Marc and Bohné, Thomas and Guevara, Leonardo},
+  journal = {Computers and Electronics in Agriculture},
+  volume = {258},
+  pages = {112705},
+  year = {2027},
+  month = feb,
+  doi = {10.1016/j.compag.2026.112705}
+}
+```
